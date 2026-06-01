@@ -12,10 +12,6 @@ public class NextDayCalculator {
 
         // Logic LeapYear and 30/31-day months
         boolean isLeapYear = (year % 400 == 0) || (year % 4 == 0 && year % 100 != 0);
-        boolean have31Days = switch (month) {
-            case 4, 6, 9, 11 -> false;
-            default -> true;
-        };
 
         int maxDays = switch (month) {
             case 4, 6, 9, 11 -> 30;
